@@ -13,6 +13,8 @@
 </p>
 <p align="center">macOS Sonoma 14 or later &nbsp; · &nbsp; Apple silicon and Intel</p>
 
+<p align="center"><img src="assets/ripple-closed-notch.png" width="400" alt="Ripple in the closed notch"></p>
+
 <p align="center">
   <img src="assets/overview.png" width="570" alt="Ripple Overview with the time, a calendar strip and a mini player">
 </p>
