@@ -5,6 +5,7 @@
 <p align="center">
   Your music, next meeting and most-used tools at the top of your Mac.
 </p>
+<p align="center"><strong>Free for macOS</strong></p>
 <p align="center">
   <strong><a href="https://github.com/LegendBonz/Ripple/releases/latest/download/Ripple.dmg">Download Ripple for macOS</a></strong>
   &nbsp; · &nbsp; <a href="https://github.com/LegendBonz/Ripple/releases/latest">Release notes &amp; checksum</a>
