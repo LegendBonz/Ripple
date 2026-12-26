@@ -10,7 +10,7 @@
   &nbsp; · &nbsp; <a href="#feature-tour">Explore 26 tools</a>
   &nbsp; · &nbsp; <a href="PRIVACY.md">Privacy</a>
 </p>
-<p align="center"><strong>Free for macOS</strong> &nbsp; · &nbsp; Version 1.6.8 &nbsp; · &nbsp; macOS 14 or later &nbsp; · &nbsp; Apple silicon and Intel</p>
+<p align="center"><strong>Free for macOS</strong> &nbsp; · &nbsp; Version 1.6.11 &nbsp; · &nbsp; macOS 14 or later &nbsp; · &nbsp; Apple silicon and Intel</p>
 
 <p align="center"><a href="assets/ripple-closed-notch.png"><img src="assets/ripple-closed-notch.png" width="364" alt="Ripple in the closed notch with a compact time and analogue clock"></a></p>
 
@@ -305,7 +305,7 @@ Unsupported controls generally pass through to macOS. Control Centre sliders and
 <table>
 <tr><th width="50%">AirPods connected</th><th width="50%">External drive connected</th></tr>
 <tr><td align="center"><a href="assets/airpods.png"><img src="assets/airpods.png" width="410" alt="An AirPods connection notice with left, right and case charge levels"></a></td><td align="center"><a href="assets/drive-alert.png"><img src="assets/drive-alert.png" width="410" alt="A new drive named Backup SSD with an Eject button"></a></td></tr>
-<tr><td valign="top">See left, right and case percentages when macOS provides them. Optional low-battery notices trigger at 15%.</td><td valign="top">Keep working in your current tool or choose <strong>Eject</strong> to ask macOS to unmount a supported drive. Ripple never forces the drive to eject.</td></tr>
+<tr><td valign="top">Turn on <strong>System HUD → Bluetooth connections</strong> to see left, right and case percentages on connection. Late readings fill in as they arrive. A dash means macOS hasn’t reported a value. Optional low-battery notices trigger at 15%.</td><td valign="top">Keep working in your current tool or choose <strong>Eject</strong> to ask macOS to unmount a supported drive. Ripple never forces the drive to eject.</td></tr>
 </table>
 
 Enable **Widgets → Show connected battery levels in Overview** with Battery and Devices on to see accessory percentages beside the Mac’s charge. Audio profiles can remember a level for each output. Automatic restoration can lower a supported level on reconnect. Boosts need a manual choice.

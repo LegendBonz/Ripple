@@ -1,6 +1,6 @@
 # Privacy and permissions
 
-[Back to Ripple](README.md) · Version 1.6.8
+[Back to Ripple](README.md) · Version 1.6.11
 
 You can use the island, timers and File Shelf without signing in. Pick the widgets you want in **Settings**. Pausing the island hides it while enabled services can keep running. Turn a feature off to stop it or quit Ripple. Review system permissions in **System Settings → Privacy & Security**.
 
