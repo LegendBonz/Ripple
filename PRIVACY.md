@@ -21,6 +21,12 @@ You can use the island, timers and File Shelf without signing in. Pick the widge
 | Audio and devices | Bluetooth can show available connections and battery levels. Optional system audio analysis measures the output mix for the visualiser without saving the audio. |
 | Window tools | Snap uses Accessibility to position windows. Optional app switching previews use Accessibility and Screen Recording to obtain thumbnails of eligible windows. |
 
+**Keyboard and gesture access** can include Accessibility for window switching, Snap, direct insertion and supported media keys. Input Monitoring may be needed for passive key indicators or Escape detection when another app has focus. Turn off the corresponding feature to stop using it.
+
+**Meeting detection** can use app audio activity. With the Chrome integration, Ripple can check the selected tab for a joined Google Meet. Voice follow uses your Mac’s microphone separately. Muting the meeting can leave voice follow active. Pause the reader or close it to stop listening.
+
+**Local tools** include document conversion, screenshot text recognition and translation on supported macOS versions. Language packs may require a download. Exported settings can identify configured apps and displays. Keep backups private.
+
 ## Assistant
 
 **ChatGPT** is optional. Your browser handles sign-in with OpenAI. Ripple saves its credentials in your login Keychain. Account metadata, a per-installation identifier and your selected model are saved locally. Each user signs in separately.
