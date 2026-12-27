@@ -1,35 +1,49 @@
 <p align="center">
-  <img src="assets/ripple.png" width="96" alt="Ripple app icon">
+  <a href="https://monolabs.pages.dev/ripple"><img src="assets/ripple.png" width="80" alt="Ripple app icon"></a>
 </p>
+
 <h1 align="center">Ripple</h1>
-<p align="center"><strong>Music, files and your next meeting, one hover away.</strong></p>
-<p align="center">
-  <a href="https://github.com/LegendBonz/Ripple/releases/latest/download/Ripple.dmg"><strong>Download Ripple for Mac</strong></a>
-  &nbsp; · &nbsp; <a href="#installation">Install</a>
-  &nbsp; · &nbsp; <a href="#appearance">Customise</a>
-  &nbsp; · &nbsp; <a href="#feature-tour">Explore 26 tools</a>
-  &nbsp; · &nbsp; <a href="PRIVACY.md">Privacy</a>
-</p>
-<p align="center"><strong>Free for macOS</strong> &nbsp; · &nbsp; Version 1.6.11 &nbsp; · &nbsp; macOS 14 or later &nbsp; · &nbsp; Apple silicon and Intel</p>
 
-<p align="center"><a href="assets/ripple-closed-notch.png"><img src="assets/ripple-closed-notch.png" width="364" alt="Ripple in the closed notch with a compact time and analogue clock"></a></p>
+<p align="center"><strong>Check your calendar, change tracks and grab a file without leaving your work.</strong></p>
 
 <p align="center">
-  <a href="assets/overview.png"><img src="assets/overview.png" width="632" alt="Overview showing two upcoming events, a Melbourne forecast, a mini player and a narrow battery and audio row"></a>
+  <a href="https://monolabs.pages.dev/ripple"><strong>Explore Ripple ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://monolabs.pages.dev/ripple#try">Try the interactive demo</a> &nbsp; · &nbsp;
+  <a href="https://monolabs.pages.dev/ripple#privacy">Privacy &amp; permissions</a>
 </p>
-
-Hover over the notch to check your calendar, change tracks or pick up a file you dropped there earlier. Move away and Ripple folds back into a clock. On a display without a notch, a virtual island gives you the same tools.
-
-> [!IMPORTANT]
-> **Before installing** · This build is ad hoc signed. Apple has not notarised it, so macOS may warn you or block it from opening. Review [Apple’s guidance](https://support.apple.com/en-us/102445) and leave your Mac’s security protections enabled.
-
-## Appearance
-
-Open the gear, choose **Appearance** and click the preview to see how the island opens and closes. The example below uses Liquid Glass with a custom mint accent, a 540 pt expanded width and a 26 pt corner radius.
 
 <p align="center">
-  <a href="assets/appearance.png"><img src="assets/appearance.png" width="748" alt="Appearance settings showing the live preview, all four finishes, separate outline switches, nine colour presets, a custom hex field and four shape sliders"></a>
+  <img src="assets/overview.png" width="650" alt="Overview showing two upcoming events, a Melbourne forecast, a mini player and a narrow battery and audio row">
 </p>
+
+## A dashboard at the top of your screen
+
+Hover over the notch to see your next appointment, check the forecast or pause a track. Move away and Ripple folds back into a clock. On a display without a notch, the same controls open from a compact island.
+
+<p align="center">
+  <img src="assets/ripple-closed-notch.png" width="300" alt="Ripple in the closed notch with a compact time and analogue clock">
+</p>
+
+<p align="center"><em>Prefer an empty menu bar? Turn off the time and clock in Appearance.</em></p>
+
+| When you’re… | Try this |
+| --- | --- |
+| Joining a call | Open the meeting link from Calendar, check your camera in Mirror and keep talking points in Prompter. |
+| Moving files between apps | Drag a file to the File Shelf, switch apps, then drag it into your document. |
+| Settling in to work | Start a focus timer and change tracks without covering your work. |
+
+These screenshots show Ripple on macOS. Visit [Mono Labs](https://monolabs.pages.dev/ripple) for availability, system requirements and a look at the private Windows preview.
+
+## Make it yours
+
+Unlock Overview to rearrange its widgets. In **Appearance**, pick a finish and accent colour, then adjust the width and corners to suit your display.
+
+<p align="center">
+  <img src="assets/appearance.png" width="740" alt="Appearance settings showing the live preview, all four finishes, separate outline switches, nine colour presets, a custom hex field and four shape sliders">
+</p>
+
+<details>
+<summary><strong>Explore finishes, colours and hover gestures</strong></summary>
 
 <table>
 <tr><th width="50%">Liquid Glass</th><th width="50%">Clear Glass</th></tr>
@@ -68,17 +82,18 @@ Double-click to pin or unpin by default. Scroll over the compact island for volu
 
 </details>
 
-## Feature tour
+</details>
+
+## Feature guide
+
+Open the four-square menu to browse your tools. Choose what appears in **Settings → Widgets**. Expand a topic for screenshots and setup tips. These examples use sample data and may show earlier layouts.
 
 <p align="center">
-  <a href="assets/features.png"><img src="assets/features.png" width="606" alt="Ripple’s grid of 26 tools with every optional feature enabled"></a>
+  <img src="assets/features.png" width="535" alt="Ripple’s tool picker with the available widgets enabled">
 </p>
 
-The four squares open the grid. Turn individual tools on or off in **Settings → Widgets**. Select a picture for a closer look. Screenshots of Ripple use sample data, including simulated calls, playback, forecasts and Assistant replies. The layout and accent vary between examples. The available controls depend on your Mac, permissions and connected apps. Some examples show earlier dock layouts.
-
-[Layout](#layout-and-navigation) · [Calendar and weather](#calendar-and-weather) · [Music](#music-and-audio) · [Files](#files-and-screenshots) · [Windows](#windows-and-displays) · [Meetings](#meetings-and-presentations) · [Assistant](#assistant-and-language) · [Timers](#timers-and-quick-controls) · [Devices](#devices-and-alerts) · [Usage](#usage-and-shortcuts)
-
-### Layout and navigation
+<details>
+<summary><strong>Rearrange the dashboard and choose what opens first</strong></summary>
 
 <table>
 <tr><th width="50%">Overview</th><th width="50%">Mini Dashboard</th></tr>
@@ -102,7 +117,10 @@ Use **Settings → Widgets** to save different Dashboard profiles. For example, 
 
 </details>
 
-### Calendar and weather
+</details>
+
+<details>
+<summary><strong>Check your calendar, weather and meeting reminders</strong></summary>
 
 <table>
 <tr><th width="50%">Calendar</th><th width="50%">Weather</th></tr>
@@ -127,11 +145,14 @@ With meeting links and visible event details enabled, **Live Activities → Meet
   <a href="assets/meeting-alert.png"><img src="assets/meeting-alert.png" width="330" alt="A two-minute Google Meet reminder with a Join button"></a>
 </p>
 
-Choose a city under **Widgets → Weather** or enable **Use Current Location**. Ripple uses location only for weather. Open-Meteo receives coordinates rounded to 0.01°. Ripple checks a bundled map around Hồ Chí Minh City and asks Apple for a place name when needed. **≈** marks uncertainty near a boundary. A neighbourhood label can be more precise than the forecast grid. [Data sources and location handling](PRIVACY.md#data-credits).
+Choose a city under **Widgets → Weather** or enable **Use Current Location**. If the nearest place name looks wrong, set your city manually.
 
 </details>
 
-### Music and audio
+</details>
+
+<details>
+<summary><strong>Control playback, audio levels and lyrics</strong></summary>
 
 <table>
 <tr><th width="50%">Now Playing</th><th width="50%">Synced lyrics</th></tr>
@@ -158,7 +179,10 @@ Music, Apple TV and Spotify expose individual player volume. Safari targets the 
 
 </details>
 
-### Files and screenshots
+</details>
+
+<details>
+<summary><strong>Keep files, use AirDrop and edit screenshots</strong></summary>
 
 <table>
 <tr><th width="50%">File Shelf</th><th width="50%">AirDrop</th></tr>
@@ -191,7 +215,10 @@ Choose **Live Activities → File activity** to opt into screenshots or download
 
 </details>
 
-### Windows and displays
+</details>
+
+<details>
+<summary><strong>Arrange windows and choose your displays</strong></summary>
 
 <p align="center">
   <a href="assets/window-snap.png"><img src="assets/window-snap.png" width="562" alt="Window Snap with Fill, Left, Right, Top, Bottom and two-window layouts"></a>
@@ -215,7 +242,10 @@ Enable **Keyboard Shortcuts → Window previews on ⌘Tab** to switch between wi
 
 </details>
 
-### Meetings and presentations
+</details>
+
+<details>
+<summary><strong>Take notes, check your camera and use the prompter</strong></summary>
 
 <table>
 <tr><th width="50%">Notes</th><th width="50%">Mirror</th></tr>
@@ -249,7 +279,10 @@ Enable **Keyboard Shortcuts → Window previews on ⌘Tab** to switch between wi
 
 **Quiet during presentations** suppresses incidental Ripple alerts and accidental hover during detected presentations. It can recognise full-screen Keynote, PowerPoint and LibreOffice windows or connected Google Slides. Click to open the island. Close private panels before sharing your screen.
 
-### Assistant and language
+</details>
+
+<details>
+<summary><strong>Work with Assistant, dictation and translation</strong></summary>
 
 <table>
 <tr><th width="50%">Choose how to answer</th><th width="50%">Ask a follow-up</th></tr>
@@ -265,7 +298,10 @@ ChatGPT is optional. Model access and usage limits depend on your account. When 
 <tr><td valign="top">Dictate on this Mac, check the text, then copy it. Direct insertion needs Accessibility and a supported text field. Dictation and voice follow take turns using the microphone.</td><td valign="top">Choose two languages or detect the source, then translate on device with macOS 15 or later. Some languages require a download. macOS 14 offers guidance for the system Translate command.</td></tr>
 </table>
 
-### Timers and quick controls
+</details>
+
+<details>
+<summary><strong>Start a timer or adjust brightness and volume</strong></summary>
 
 <table>
 <tr><th width="50%">Timer and stopwatch</th><th width="50%">Pomodoro</th></tr>
@@ -294,7 +330,10 @@ Unsupported controls generally pass through to macOS. Control Centre sliders and
 
 </details>
 
-### Devices and alerts
+</details>
+
+<details>
+<summary><strong>Check AirPods batteries and manage alerts</strong></summary>
 
 <table>
 <tr><th width="50%">Devices</th><th width="50%">Battery</th></tr>
@@ -326,7 +365,10 @@ Turn on **Live Activities → Pause music on disconnect** to pause supported pla
 
 </details>
 
-### Usage and shortcuts
+</details>
+
+<details>
+<summary><strong>View app usage and manage clipboard history</strong></summary>
 
 <table>
 <tr><th width="50%">System Analytics</th><th width="50%">Screen Time</th></tr>
@@ -342,32 +384,10 @@ Turn on **Live Activities → Pause music on disconnect** to pause supported pla
 
 **Settings → Performance → Energy saver** lowers the update frequency for the visualiser, playback and system graphs. The island keeps the system animation clock. Turn off clipboard history before copying secrets. Filtering cannot detect every sensitive item.
 
-## Installation
-
-1. Download **[Ripple.dmg](https://github.com/LegendBonz/Ripple/releases/latest/download/Ripple.dmg)**. The automatically generated source archives contain the public guide and images.
-2. Quit any earlier copy. Open the disk image, drag Ripple into **Applications**, then eject the disk image.
-3. Open **Ripple** from Applications and look at the top of the screen. Ripple runs as a menu bar app without a Dock icon. Hover or click, then choose the gear. You can use the island without signing into Assistant.
-
-<p align="center">
-  <a href="assets/installer.png"><img src="assets/installer.png" width="480" alt="The Ripple disk image with the app on the left and Applications on the right"></a>
-</p>
-
-<details>
-<summary><strong>Verify the download or update an existing installation</strong></summary>
-
-Download **SHA256SUMS.txt** from the [same release](https://github.com/LegendBonz/Ripple/releases/latest) as the disk image. In Terminal, from the directory containing both files, run the following command.
-
-```sh
-shasum -a 256 -c SHA256SUMS.txt
-```
-
-A matching checksum confirms the downloaded bytes match the release. It cannot verify the publisher’s identity. The app and disk image have ad hoc signatures. Apple has not notarised this build.
-
-Before updating, save any temporary script or Assistant draft and quit Ripple. Replace the app in Applications. macOS may ask for privacy permissions again. Check that you are opening the intended copy before approving any request.
-
 </details>
 
-### Everyday shortcuts
+<details>
+<summary><strong>Keyboard shortcuts and troubleshooting</strong></summary>
 
 | Action | How |
 | --- | --- |
@@ -387,17 +407,20 @@ Before updating, save any temporary script or Assistant draft and quit Ripple. R
 
 </details>
 
-### Privacy and support
+</details>
 
-[Review permissions and data use](PRIVACY.md) before connecting a service. You can disable tools individually. **Pause island** hides the interface while some enabled services continue running. Choose **Quit App** in Settings to stop Ripple.
+## Privacy and support
 
-If something goes wrong, include the Ripple version, macOS version, Mac model, display setup and the steps that reproduce it in a [bug report](https://github.com/LegendBonz/Ripple/issues). Remove private details from screenshots and logs first.
+The Mac preview is signed locally and hasn’t been notarised by Apple. macOS may block it from opening. Review [Ripple’s permissions and signing information](https://monolabs.pages.dev/ripple#privacy) before you decide which features to use.
+
+Pausing the island hides it. To stop all active services, quit Ripple. The [archived Mac privacy guide](PRIVACY.md) describes data handling in the earlier build.
+
+[Report an issue](https://github.com/getmonolabs/Ripple/issues) with your app and macOS versions and the steps to reproduce it. Remove personal details from screenshots and logs before posting.
+
+---
 
 <p align="center">
-  <a href="https://github.com/LegendBonz/Ripple/releases/latest"><strong>Latest release</strong></a>
-  &nbsp; · &nbsp; <a href="#appearance">Appearance</a>
-  &nbsp; · &nbsp; <a href="#feature-tour">Feature tour</a>
-  &nbsp; · &nbsp; <a href="PRIVACY.md">Privacy</a>
+  <a href="https://monolabs.pages.dev/ripple"><strong>Ripple by Mono Labs</strong></a> &nbsp; · &nbsp;
+  <a href="https://monolabs.pages.dev/ripple#faq">FAQ</a> &nbsp; · &nbsp;
+  <a href="https://monolabs.pages.dev/cove">Explore Cove</a>
 </p>
-
-Ripple is distributed as a compiled Mac app. The Swift project remains private.
